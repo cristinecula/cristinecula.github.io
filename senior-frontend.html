@@ -136,11 +136,14 @@
     <p>
       Senior Frontend Engineer with 15 years building for the web - from founding-team SaaS to
       a Nasdaq-listed AI platform. Expert in Web Components, the modern web platform, React hooks
-      internals and large-scale frontend architecture, with full-stack roots (PHP, MySQL, Varnish, Ansible).
-      Track record of zero-downtime framework migrations, eliminating performance issues and
-      memory leaks in apps serving millions of records, and building testing infrastructure that
-      keeps a shared component library safely shippable. ~3,000 merged open-source pull requests
-      since 2012, maintainer of pionjs.
+      internals and large-scale frontend architecture, with deep full-stack roots: production
+      Node.js backends and REST APIs with OAuth, third-party integrations with external services,
+      background processing on RabbitMQ message queues and data stores across MySQL and MongoDB,
+      on Docker/Ansible infrastructure.
+      Track record of zero-downtime framework migrations and production releases, eliminating
+      performance issues and memory leaks in apps serving millions of records, and building testing
+      infrastructure that keeps a shared component library safely shippable. ~3,000 merged
+      open-source pull requests since 2012, maintainer of pionjs.
     </p>
   </div>
 
@@ -169,12 +172,12 @@
       </div>
       <div class="job-note">B2B SaaS platform for embedding customizable widgets (players, feeds, forms) on third-party websites; REST API + OAuth foundation for a planned widget marketplace</div>
       <ul>
-        <li><strong>Built the platform end to end</strong> - PHP and Node.js backends (Express, Koa, Joi), MySQL schema, JavaScript frontend and deployment - owning everything from database to devops and caching.</li>
-        <li><strong>Designed and implemented the platform's REST API with OAuth authentication</strong>, enabling widget publishing and iframe embedding on external sites and site builders (Wix, Shopify) - the foundation for the planned third-party widget marketplace.</li>
+        <li><strong>Built the platform end to end</strong> - PHP and Node.js backends (Express, Koa, Joi), MySQL schema and MongoDB collections for document-shaped data, background processing on RabbitMQ message queues, and the JavaScript frontend and deployment - owning everything from database to devops and caching.</li>
+        <li><strong>Designed and implemented the platform's REST API with OAuth authentication</strong>, including third-party integrations with external services and site builders (Wix, Shopify) - enabling widget publishing and iframe embedding on external sites, the foundation for the planned third-party widget marketplace.</li>
+        <li><strong>Ran lean, repeatable production infrastructure as code:</strong> services containerized with Docker (PHP, MySQL, Varnish) on three minimal DigitalOcean servers, provisioned and configured with Ansible - owning production releases and deployment, and resolving production issues independently as they came up.</li>
+        <li><strong>Served high-traffic embeds through a Varnish front-cache with zero downtime</strong> on major publishers such as lefigaro.fr, handling tens of thousands of embed impressions.</li>
         <li><strong>Evolved the widget frontend stack from jQuery to Svelte 1/2</strong> as widgets grew in complexity - contributing fixes upstream to sveltejs/svelte and sveltejs/svelte-loader along the way.</li>
         <li><strong>Built the widgets' admin interfaces in React, shipped in the Wix admin UI</strong> - letting site owners configure Widgetic widgets directly on the platform.</li>
-        <li><strong>Served high-traffic embeds through a Varnish front-cache with zero downtime</strong> on major publishers such as lefigaro.fr, handling tens of thousands of embed impressions.</li>
-        <li><strong>Ran lean, repeatable production infrastructure:</strong> services containerized with Docker (PHP, MySQL, Varnish) on three minimal DigitalOcean servers, provisioned with Ansible.</li>
       </ul>
     </div>
 
@@ -234,11 +237,11 @@
   <section>
     <h2>Skills</h2>
     <div class="skill-row"><div class="skill-label">Languages</div><div class="skill-list">JavaScript (ES modules), TypeScript, PHP, HTML, CSS</div></div>
+    <div class="skill-row"><div class="skill-label">Backend</div><div class="skill-list">Node.js (Express, Koa, Joi), REST API design, OAuth, third-party integrations (webhooks, site-builder APIs), background processing with RabbitMQ, PHP / Symfony, MySQL, MongoDB</div></div>
     <div class="skill-row"><div class="skill-label">Frontend</div><div class="skill-list">Web Components, Lit / lit-html, React (app development + hooks internals via pionjs), modern CSS, performance profiling, Baseline web APIs</div></div>
-    <div class="skill-row"><div class="skill-label">Backend</div><div class="skill-list">Node.js (Express, Koa, Joi), REST API design, OAuth, PHP / Symfony, MySQL</div></div>
-    <div class="skill-row"><div class="skill-label">Infra &amp; DevOps</div><div class="skill-list">Docker, Varnish, Ansible, DigitalOcean, GitHub Actions, CI/CD</div></div>
+    <div class="skill-row"><div class="skill-label">Infra &amp; DevOps</div><div class="skill-list">Docker, Ansible (infrastructure as code), Varnish, DigitalOcean, GitHub Actions, CI/CD &middot; familiar with Google Cloud &amp; Kubernetes</div></div>
     <div class="skill-row"><div class="skill-label">Tooling &amp; Testing</div><div class="skill-list">Vite, PollyJS (API recording), SSE streaming, end-to-end testing</div></div>
-    <div class="skill-row"><div class="skill-label">Practices</div><div class="skill-list">Zero-downtime migrations, component library architecture, mentoring</div></div>
+    <div class="skill-row"><div class="skill-label">Practices</div><div class="skill-list">Production releases &amp; deployment, independent production troubleshooting, zero-downtime migrations, component library architecture, mentoring</div></div>
   </section>
 
   <section>
